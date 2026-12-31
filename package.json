@@ -1,0 +1,26 @@
+{
+  "name": "@enqop/feint",
+  "version": "0.1.0",
+  "description": "Fake risky requests in Claude Code, to see whether you still read before you allow.",
+  "type": "module",
+  "bin": {
+    "feint": "bin/feint.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/unit.test.mjs",
+    "test:claude": "node test/claude.mjs"
+  },
+  "license": "MIT",
+  "author": "Enrique Jose Ortega",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/enqop/feint.git"
+  }
+}
